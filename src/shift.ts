@@ -42,13 +42,13 @@ if (import.meta.main) {
   const server = await startPostgres((process.env.PG_VERSION as Version) ?? '19');
   const off = (h: number) => (h === 0 ? 'right' : `${Math.abs(h)} h ${h > 0 ? 'late' : 'early'}`);
   const line = (...cells: string[]) =>
-    console.log(cells.map((c, i) => c.padEnd([16, 26, 15, 19, 0][i])).join(''));
+    console.log(cells.map((c, i) => c.padEnd([16, 18, 10, 11, 0][i])).join(''));
   try {
     console.log(`Prisma 7.10.1 on Postgres ${await server.version()}`);
-    line('column', 'session', 'stored', 'read back', 'reads a correct row');
+    line('column', 'session', 'stored', 'read back', 'good row');
     for (const c of CASES) {
       const r = await shift(server, c);
-      const session = c.pinned ? 'New York, pinned to UTC' : c.session;
+      const session = `${c.session === NEW_YORK ? 'New York' : c.session}${c.pinned ? ', pinned' : ''}`;
       line(c.type, session, off(r.stored), off(r.roundTrip), off(r.readsCorrectRow));
     }
   } finally {

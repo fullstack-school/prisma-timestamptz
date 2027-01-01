@@ -8,13 +8,15 @@ What a Prisma `DateTime` holds in Postgres when the session isn't in UTC, and a 
 ```console
 $ npm run -s shift
 Prisma 7.10.1 on Postgres 19.0
-column          session                   stored         read back          reads a correct row
-timestamp(3)    UTC                       right          right              right
-timestamp(3)    America/New_York          right          right              right
-timestamptz(3)  UTC                       right          right              right
-timestamptz(3)  America/New_York          4 h late       right              4 h early
-timestamptz(3)  New York, pinned to UTC   right          right              right
+column          session           stored    read back  good row
+timestamp(3)    UTC               right     right      right
+timestamp(3)    New York          right     right      right
+timestamptz(3)  UTC               right     right      right
+timestamptz(3)  New York          4 h late  right      4 h early
+timestamptz(3)  New York, pinned  right     right      right
 ```
+
+`good row` is how Prisma reads a row that Postgres holds at the right instant.
 
 ## What it shows
 
