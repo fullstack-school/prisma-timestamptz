@@ -19,13 +19,13 @@
     "check": "npm run typecheck && npm run lint && npm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
-    "typescript": "7.0.2",
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
     "@types/pg": "8.23.1",
     "embedded-postgres": "19.0.0-beta.20",
     "embedded-postgres-18": "npm:embedded-postgres@18.7.0-beta.19",
-    "prisma": "7.10.1"
+    "prisma": "8.0.1"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
