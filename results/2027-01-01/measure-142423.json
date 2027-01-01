@@ -1,0 +1,274 @@
+{
+  "at": "2027-01-01T14:24:23.098Z",
+  "machine": {
+    "cpu": "AMD EPYC 7B13",
+    "cores": 8,
+    "node": "v24.23.0"
+  },
+  "results": [
+    {
+      "postgres": "18.7",
+      "rows": 250000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 465,
+      "rounds": [
+        465,
+        452,
+        480
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 250000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 79,
+      "rounds": [
+        77,
+        82,
+        79
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 250000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 2,
+      "rounds": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 500000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 953,
+      "rounds": [
+        962,
+        953,
+        953
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 500000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 151,
+      "rounds": [
+        148,
+        153,
+        151
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 500000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 3,
+      "rounds": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 1000000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 1668,
+      "rounds": [
+        1668,
+        1492,
+        1690
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 1000000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 263,
+      "rounds": [
+        272,
+        263,
+        263
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 1000000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 2,
+      "rounds": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 2000000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 3799,
+      "rounds": [
+        3799,
+        3955,
+        3506
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 2000000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 614,
+      "rounds": [
+        660,
+        614,
+        611
+      ]
+    },
+    {
+      "postgres": "18.7",
+      "rows": 2000000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 3,
+      "rounds": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 250000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 459,
+      "rounds": [
+        453,
+        459,
+        484
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 250000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 77,
+      "rounds": [
+        81,
+        77,
+        77
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 250000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 3,
+      "rounds": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 500000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 909,
+      "rounds": [
+        967,
+        909,
+        766
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 500000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 147,
+      "rounds": [
+        147,
+        143,
+        154
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 500000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 3,
+      "rounds": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 1000000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 1790,
+      "rounds": [
+        1790,
+        1721,
+        1855
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 1000000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 277,
+      "rounds": [
+        277,
+        279,
+        275
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 1000000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 2,
+      "rounds": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 2000000,
+      "name": "timestamptz(3) USING … AT TIME ZONE 'UTC'",
+      "median": 3677,
+      "rounds": [
+        3192,
+        3677,
+        3705
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 2000000,
+      "name": "timestamptz(6), UTC session, index kept",
+      "median": 626,
+      "rounds": [
+        586,
+        626,
+        662
+      ]
+    },
+    {
+      "postgres": "19.0",
+      "rows": 2000000,
+      "name": "timestamptz(6), UTC session, index dropped first",
+      "median": 2,
+      "rounds": [
+        3,
+        2,
+        2
+      ]
+    }
+  ]
+}

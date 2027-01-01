@@ -1,0 +1,19 @@
+generator client {
+  provider            = "prisma-client"
+  output              = "../generated/before"
+  importFileExtension = "ts"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Order {
+  id        Int      @id @default(autoincrement())
+  label     String
+  placedAt  DateTime
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([placedAt])
+}

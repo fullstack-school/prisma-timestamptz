@@ -1,0 +1,41 @@
+{
+  "name": "prisma-timestamptz",
+  "private": true,
+  "type": "module",
+  "description": "Prisma 7 and time zones on Postgres 18 and 19: what a DateTime column holds when the session isn't in UTC, which ALTER to timestamptz rewrites the table, and what Prisma 8 does with the old columns.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install.ts",
+    "shift": "node src/shift.ts",
+    "rewrite": "node src/rewrite.ts",
+    "measure": "node src/measure.ts",
+    "test": "node --test --test-concurrency=3 test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "@types/pg": "8.23.1",
+    "embedded-postgres": "19.0.0-beta.20",
+    "embedded-postgres-18": "npm:embedded-postgres@18.7.0-beta.19",
+    "prisma": "7.10.1"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "pg": "8.23.1"
+  },
+  "allowScripts": {
+    "@embedded-postgres/linux-x64@19.0.0-beta.20": true,
+    "@embedded-postgres/linux-x64@18.7.0-beta.19": true,
+    "@prisma/engines@7.10.1": true,
+    "prisma@7.10.1": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "prisma-timestamptz",
+  "title": "Prisma 7 DateTime with timestamptz needs a UTC session timezone",
+  "article": "https://fullstack.school/prisma-datetime-timezone/",
+  "measured": {
+    "on": "1 Jan 2027, AMD EPYC 7B13 (8 cores), Linux 6.12, Node 24.23.0, Prisma 7.10.1, Postgres 19.0",
+    "items": [
+      {
+        "value": "4 h late",
+        "label": "a timestamptz value Prisma 7 stored from a New York session in July, and read back as if it were right"
+      },
+      {
+        "value": "3,677 → 2 ms",
+        "label": "the longest a read waited on 2,000,000 rows, median of 3: USING … AT TIME ZONE 'UTC', then timestamptz(6) with the index dropped first"
+      },
+      {
+        "value": "6 of 6, 0 of 3",
+        "label": "Claude Code migrations that avoided the table rewrite, when the prompt gave the row count and when it didn't"
+      }
+    ]
+  },
+  "tryInXano": false
+}

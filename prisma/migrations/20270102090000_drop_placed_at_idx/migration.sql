@@ -1,0 +1,1 @@
+DROP INDEX CONCURRENTLY IF EXISTS "Order_placedAt_idx";
